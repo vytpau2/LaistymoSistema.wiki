@@ -1,1 +1,1 @@
-Welcome to the LaistymoSistema wiki!
+Projekto „Laistymo sistema“ wiki!
