@@ -15,4 +15,8 @@ Temperatūros sensoriaus testiniai rezultatai:
 Ultragarso (atstumo) sensoriaus testiniai rezultatai:
 ![Sensorius](https://github.com/vytpau2/LaistymoSistema/blob/master/UltragarsoTestas.jpg)
 
-Tolimesnę eiga pildysim ateityje..
+# 4. Visos sistemos sujungimas
+![Sistema](https://github.com/vytpau2/LaistymoSistema/blob/master/Sistemos.JPG)
+
+# 5. Paėmėme eksperimentinį augalą, testuojame su juo sistemą
+![Augalas](https://github.com/vytpau2/LaistymoSistema/blob/master/PrijungtasAugalas.JPG)
